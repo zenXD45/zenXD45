@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Zen
+# Hi 👋, I'm Parag
 
 ### Full-Stack Developer · Linux Tinkerer
 
