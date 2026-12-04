@@ -6,8 +6,8 @@ Full-stack developer in Dehradun, India. I build real-time web apps, encryption 
 
 ## Work
 
-**[FlowBoard](https://github.com/zenXD45/flowboard)** — real-time Kanban  
-HTTP for reads, acknowledged socket commands for writes. Optimistic card moves are checked against server-side versions, so a stale drag gets rejected instead of corrupting the board. `React 19` `Express 5` `MongoDB` `Socket.io` [live](https://flowboard-nine-cyan.vercel.app)
+**[FlowBoard](https://github.com/zenXD45/flowboard)** — real-time Kanban · [live](https://flowboard-nine-cyan.vercel.app)  
+HTTP for reads, acknowledged socket commands for writes. Optimistic card moves are checked against server-side versions, so a stale drag gets rejected instead of corrupting the board. `React 19` `Express 5` `MongoDB` `Socket.io`
 
 **[Cipher](https://github.com/zenXD45/cipher)** — chat the server can't read  
 Messages are sealed with AES-256-GCM in the browser, content keys wrapped with RSA-OAEP, private keys kept in IndexedDB. The server only ever holds ciphertext. `React` `Node` `Web Crypto` `Socket.io`
