@@ -18,36 +18,36 @@ Full-stack developer in Dehradun, India. I build the parts of a product that are
 <p>
   <b>Languages</b><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,lua,c&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,python,lua,c&amp;theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts,js,python,lua,c&amp;theme=light" alt="TypeScript, JavaScript, Python, Lua, C" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Clua%2Cc&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Clua%2Cc&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Clua%2Cc&amp;theme=light" alt="TypeScript, JavaScript, Python, Lua, C" />
   </picture>
 </p>
 
 <p>
   <b>Web</b><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css,nodejs,express&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css,nodejs,express&amp;theme=light" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css,nodejs,express&amp;theme=light" alt="React, Next.js, Tailwind, Vite, HTML, CSS, Node.js, Express" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cvite%2Chtml%2Ccss%2Cnodejs%2Cexpress&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cvite%2Chtml%2Ccss%2Cnodejs%2Cexpress&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cvite%2Chtml%2Ccss%2Cnodejs%2Cexpress&amp;theme=light" alt="React, Next.js, Tailwind, Vite, HTML, CSS, Node.js, Express" />
   </picture>
 </p>
 
 <p>
   <b>Data</b><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,supabase,firebase&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,supabase,firebase&amp;theme=light" />
-    <img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase,firebase&amp;theme=light" alt="MongoDB, PostgreSQL, Supabase, Firebase" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb%2Cpostgres%2Csupabase%2Cfirebase&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb%2Cpostgres%2Csupabase%2Cfirebase&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=mongodb%2Cpostgres%2Csupabase%2Cfirebase&amp;theme=light" alt="MongoDB, PostgreSQL, Supabase, Firebase" />
   </picture>
 </p>
 
 <p>
   <b>System</b><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,podman,aws,git,github,postman,linux,arch,bash,neovim&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,podman,aws,git,github,postman,linux,arch,bash,neovim&amp;theme=light" />
-    <img src="https://skillicons.dev/icons?i=docker,podman,aws,git,github,postman,linux,arch,bash,neovim&amp;theme=light" alt="Docker, Podman, AWS, Git, GitHub, Postman, Linux, Arch, Bash, Neovim" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cpodman%2Caws%2Cgit%2Cgithub%2Cpostman%2Clinux%2Carch%2Cbash%2Cneovim&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cpodman%2Caws%2Cgit%2Cgithub%2Cpostman%2Clinux%2Carch%2Cbash%2Cneovim&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=docker%2Cpodman%2Caws%2Cgit%2Cgithub%2Cpostman%2Clinux%2Carch%2Cbash%2Cneovim&amp;theme=light" alt="Docker, Podman, AWS, Git, GitHub, Postman, Linux, Arch, Bash, Neovim" />
   </picture>
 </p>
 
@@ -55,12 +55,12 @@ Also in the toolbag: `Socket.io` `Web Crypto` `IndexedDB` `Capacitor` `Quickshel
 
 ## Experience
 
-**Web Developer Intern** — Him Village E-Prahari NGO (HVEP)
+**Web Developer Intern** — Him Village E-Prahari NGO (HVEP)  
 `Oct 2025 — Nov 2025`
 
 Built and maintained the organisation's web assets for its digital presence and community outreach, and worked with the internal team on frontend and backend fixes. Reworked page layouts, visuals and user flows behind their sustainability and **Waste-to-Wonder** initiatives.
 
-**BCA, Computer Science** — Swami Rama Himalayan University
+**BCA, Computer Science** — Swami Rama Himalayan University  
 `2023 — 2026`
 
 ## Selected work
