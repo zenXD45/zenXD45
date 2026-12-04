@@ -56,7 +56,7 @@
 
   <!-- headline -->
   <text x="40" y="126" font-family="'Cascadia Mono','JetBrains Mono','IBM Plex Mono',Consolas,'Courier New',monospace" font-size="58" font-weight="700" letter-spacing="6" fill="#efefeb">zenXD45</text>
-  <text x="40" y="152" font-family="'Cascadia Mono','JetBrains Mono','IBM Plex Mono',Consolas,'Courier New',monospace" font-size="16" letter-spacing="5" fill="#f2952e">RICS SYSTEMS &amp; SHIPS SOFTWARE</text>
+  <text x="40" y="152" font-family="'Cascadia Mono','JetBrains Mono','IBM Plex Mono',Consolas,'Courier New',monospace" font-size="16" letter-spacing="5" fill="#f2952e">BUILDS SYSTEMS &amp; SHIPS SOFTWARE</text>
 
   <!-- chase strip -->
   <g>

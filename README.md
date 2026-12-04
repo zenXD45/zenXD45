@@ -1,196 +1,121 @@
 <div align="center">
-
-# Hi 👋, I'm Parag
-
-### Full-Stack Developer · Linux Tinkerer
-
-![MERN](https://img.shields.io/badge/MERN-0d1117?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0d1117&color=0d1117)
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=0d1117&color=0d1117)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-0d1117?style=for-the-badge&logo=archlinux&logoColor=1793d1&labelColor=0d1117&color=0d1117)
-
+  <img src="assets/header.svg" alt="zenXD45 — personal sequencer panel" width="100%" />
 </div>
-
----
-
-## 🧑‍💻 About Me
-
-- 🌱 I'm currently building **real-time, full-stack web apps** with the MERN stack
-- 🔭 I enjoy shipping **things people actually click** — from Kanban boards to manga readers
-- 💻 **Linux tinkerer** — I run Arch (btw) on Hyprland and hand-craft my own desktop shell
-- 🤖 I integrate **LLM features** into real products (AI typing practice, in-browser assistants)
-- 🛡️ I care about **privacy** — I built a chat app that encrypts everything before it leaves the browser
-- 📍 Uttarakhand, India
-
----
-
-## 🛠️ Tech Stack
 
 <div align="center">
 
-### 💬 Languages
-<img src="https://skillicons.dev/icons?i=ts,js,python,lua,c&theme=dark" alt="TypeScript, JavaScript, Python, Lua, C" />
-<a href="https://doc.qt.io/qt-6/qmlintro.html"><img src="https://img.shields.io/badge/QML-242938?logo=qt&logoColor=41cd52&labelColor=242938&color=242938&height=48" alt="QML" /></a>
-
-### 🎨 Frontend
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark" alt="React, Next.js, HTML, CSS, Tailwind, Vite" />
-
-### ⚙️ Backend
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express" />
-<a href="https://socket.io/"><img src="https://img.shields.io/badge/Socket.io-242938?logo=socket.io&logoColor=white&labelColor=242938&color=242938&height=48" alt="Socket.io" /></a>
-
-### 🗄️ Database
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase,firebase&theme=dark" alt="MongoDB, PostgreSQL, Supabase, Firebase" />
-
-### 🧰 Tools
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,neovim,vscode&theme=dark" alt="Git, GitHub, Docker, Postman, Vercel, Neovim, VS Code" />
-
-### 🖥️ Systems
-<img src="https://skillicons.dev/icons?i=linux,arch,bash&theme=dark" alt="Linux, Arch, Bash" />
-<a href="https://hyprland.org/"><img src="https://img.shields.io/badge/Hyprland-242938?logo=hyprland&logoColor=white&labelColor=242938&color=242938&height=48" alt="Hyprland" /></a>
+<a href="https://portfolio.mparag838.workers.dev"><img src="https://img.shields.io/badge/portfolio-15181c?style=flat-square&amp;logo=cloudflare&amp;logoColor=f2952e&amp;labelColor=15181c" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/parag-manwal"><img src="https://img.shields.io/badge/linkedin-15181c?style=flat-square&amp;logo=linkedin&amp;logoColor=f2952e&amp;labelColor=15181c" alt="LinkedIn" /></a>
+<a href="mailto:mparag838@gmail.com"><img src="https://img.shields.io/badge/email-15181c?style=flat-square&amp;logo=gmail&amp;logoColor=f2952e&amp;labelColor=15181c" alt="Email" /></a>
+<a href="https://github.com/zenXD45"><img src="https://img.shields.io/badge/github-15181c?style=flat-square&amp;logo=github&amp;logoColor=f2952e&amp;labelColor=15181c" alt="GitHub" /></a>
 
 </div>
 
----
+Full-stack developer in Dehradun, India. I build the parts of a product that are easy to get wrong — **writes that race each other**, **messages that have to be encrypted before they touch the network**, a Linux desktop you actually live in. BCA 2026, mostly React and Node.
 
-## 📊 GitHub Statistics
+## Stack
 
-<div align="center">
-  <img height="190px" src="https://github-readme-stats.vercel.app/api?username=zenXD45&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff" alt="Zen's GitHub stats" />
-  <img height="190px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zenXD45&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&exclude_repo=kernel_oneplus_sm8350,android_kernel_oneplus_sm8350,Kernel_with_ksun,DriveLinkX-Desktop,DriveLinkX,HFPM" alt="Zen's top languages" />
-</div>
+<p>
+  <b>Languages</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,lua,c&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,python,lua,c&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,js,python,lua,c&amp;theme=light" alt="TypeScript, JavaScript, Python, Lua, C" />
+  </picture>
+</p>
 
----
+<p>
+  <b>Web</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css,nodejs,express&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css,nodejs,express&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css,nodejs,express&amp;theme=light" alt="React, Next.js, Tailwind, Vite, HTML, CSS, Node.js, Express" />
+  </picture>
+</p>
 
-## 🔥 GitHub Streak
+<p>
+  <b>Data</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,supabase,firebase&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,supabase,firebase&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase,firebase&amp;theme=light" alt="MongoDB, PostgreSQL, Supabase, Firebase" />
+  </picture>
+</p>
 
-<div align="center">
-  <img height="190px" src="https://streak-stats.demolab.com?user=zenXD45&hide_border=true&background=0D1117&ring=58a6ff&fire=f04a3f&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" alt="Zen's GitHub streak" />
-</div>
+<p>
+  <b>System</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,podman,aws,git,github,postman,linux,arch,bash,neovim&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,podman,aws,git,github,postman,linux,arch,bash,neovim&amp;theme=light" />
+    <img src="https://skillicons.dev/icons?i=docker,podman,aws,git,github,postman,linux,arch,bash,neovim&amp;theme=light" alt="Docker, Podman, AWS, Git, GitHub, Postman, Linux, Arch, Bash, Neovim" />
+  </picture>
+</p>
 
----
+Also in the toolbag: `Socket.io` `Web Crypto` `IndexedDB` `Capacitor` `Quickshell / QML` `REST` `CI/CD`
 
-## 📈 Contribution Graph
+## Experience
 
-<div align="center">
-  <img src="https://ghchart.rshah.org/58a6ff/zenXD45" alt="Zen's contribution graph" />
-</div>
+**Web Developer Intern** — Him Village E-Prahari NGO (HVEP)
+`Oct 2025 — Nov 2025`
 
----
+Built and maintained the organisation's web assets for its digital presence and community outreach, and worked with the internal team on frontend and backend fixes. Reworked page layouts, visuals and user flows behind their sustainability and **Waste-to-Wonder** initiatives.
 
-## 🏆 Achievements
+**BCA, Computer Science** — Swami Rama Himalayan University
+`2023 — 2026`
 
-- ✅ **22 public repos** shipped — MERN apps, Linux tooling and Python utilities
-- 💜 **zenshell** picked up **★2 stars** — a full Hyprland desktop shell written in QML
-- 🎃 **Hacktoberfest** — built [touch-grass](https://github.com/zenXD45/touch-grass), an offline-first garden planner
-- 🚀 **Live on Vercel** — [mangaverse](https://mangaverse-tawny.vercel.app) and [HFP](https://hfp-ten.vercel.app) in production
-- 🔐 Shipped an **E2E encrypted chat** where the server only ever sees ciphertext
-- 🤝 Always open to collaboration on **MERN**, **real-time apps** and **Linux desktop** projects
+## Selected work
 
----
+### FlowBoard — a collaborative Kanban that stays in sync
 
-## 🚀 Featured Projects
+`React 19` `Vite` `Express 5` `MongoDB` `Socket.io` `dnd-kit`
+[Source](https://github.com/zenXD45/flowboard) · [Live](https://flowboard-nine-cyan.vercel.app)
 
-<table>
-<tr>
-<td>
+HTTP handles reads, acknowledged socket commands handle every mutation. Optimistic card moves are checked server-side against ordering versions, so a stale drag gets rejected instead of quietly corrupting the board. Owners, members and viewers each get their own permissions; comments, assignments, due dates and live presence all sync across every open tab.
 
-### 💜 [zenshell](https://github.com/zenXD45/zenshell) `QML`
-A Hyprland desktop where **ZenShell is the entire UI** — dynamic island, dock, spotlight search and 15 generated themes on Quickshell.
+### Cipher — chat the server can't read
 
-</td>
-<td>
+`React` `Node` `MongoDB` `Socket.io` `Web Crypto` `IndexedDB`
+[Source](https://github.com/zenXD45/cipher)
 
-### 📋 [flowboard](https://github.com/zenXD45/flowboard) `JavaScript`
-Real-time collaborative Kanban board — MERN + Socket.io, fractional ordering, optimistic locking and live collaborator presence.
+AES-256-GCM messages are sealed in the browser, content keys are wrapped with RSA-OAEP, and private keys never leave IndexedDB. The server relays ciphertext it has no way to open; JWT auth, delivery and read receipts ride over Socket.io.
 
-</td>
-</tr>
-<tr>
-<td>
+### ZenShell — a Hyprland desktop written in QML
 
-### 🔐 [cipher](https://github.com/zenXD45/cipher) `JavaScript`
-End-to-end encrypted chat — AES-256-GCM in the browser, RSA-wrapped content keys, private keys kept in IndexedDB. The server only ever sees ciphertext.
+`QML` `Quickshell` `Arch Linux` `★ 8`
+[Source](https://github.com/zenXD45/zenshell)
 
-</td>
-<td>
+Dynamic island, dock, spotlight search and fifteen generated themes, drawn entirely in QML on Quickshell. It is my daily driver, so it gets fixed the moment something annoys me.
 
-### 📄 [ats-reviewer](https://github.com/zenXD45/ats-reviewer) `Python`
-An honest ATS resume reviewer and builder — checks resumes and builds ones that score 95+ on its own engine.
-
-</td>
-</tr>
-<tr>
-<td>
-
-### ⌨️ [WieType-PRO](https://github.com/zenXD45/WieType-PRO) `TypeScript`
-AI-assisted typing & writing practice powered by Google Gemini — live WPM/accuracy feedback, performance graphs and five color themes.
-
-</td>
-<td>
-
-### 🌿 [touch-grass](https://github.com/zenXD45/touch-grass) `JavaScript`
-Gardenwise — an offline-first garden planner for Hacktoberfest. Frost dates, weekly checklists and an in-browser open-weight assistant.
-
-</td>
-</tr>
-</table>
+<img src="assets/desktop.jpg" alt="ZenShell on Hyprland with the dynamic island, theme switcher and dock" width="100%" />
 
 <details>
-<summary><b>More projects →</b></summary>
+<summary><b>Everything else</b></summary>
 
-<br>
+<br />
 
-<table>
-<tr>
-<td>▪ <a href="https://github.com/zenXD45/mangaverse"><b>mangaverse</b></a> <code>TypeScript</code></td>
-<td>A free online platform to read manga · <a href="https://mangaverse-tawny.vercel.app">live →</a></td>
-</tr>
-<tr>
-<td>▪ <a href="https://github.com/zenXD45/indian-taste"><b>indian-taste</b></a> <code>TypeScript</code></td>
-<td>Marketing site for a family restaurant & homestay in Uttarakhand · Next.js 16 + Tailwind v4</td>
-</tr>
-<tr>
-<td>▪ <a href="https://github.com/zenXD45/HFP"><b>HFP</b></a> <code>JavaScript</code></td>
-<td>Full-stack ML app that predicts heart-failure risk from patient vitals · <a href="https://hfp-ten.vercel.app">live →</a></td>
-</tr>
-<tr>
-<td>▪ <a href="https://github.com/zenXD45/Chat-Spark"><b>Chat-Spark</b></a> <code>TypeScript</code></td>
-<td>An LLM-powered chat app built with Next.js</td>
-</tr>
-<tr>
-<td>▪ <a href="https://github.com/zenXD45/Zen-Shell"><b>Zen-Shell</b></a> <code>QML</code></td>
-<td>A glassmorphic Hyprland shell — Dynamic Island, Dock, Spotlight, desktop widgets</td>
-</tr>
-<tr>
-<td>▪ <a href="https://github.com/zenXD45/walker-gif-picker"><b>walker-gif-picker</b></a> <code>Python</code></td>
-<td>A native GIF picker for the Walker launcher — Hyprland & Sway ready</td>
-</tr>
-</table>
+| Project | What it is |
+| --- | --- |
+| **[ats-reviewer](https://github.com/zenXD45/ats-reviewer)** | ATS resume checker and builder that scores a resume on its own engine · [live](https://ats-reviewer.vercel.app) |
+| **[HFP](https://github.com/zenXD45/HFP)** | Full-stack heart-failure risk prediction on a Random Forest model · [live](https://hfp-ten.vercel.app) |
+| **[touch-grass](https://github.com/zenXD45/touch-grass)** | Gardenwise — offline-first garden planner for Hacktoberfest: frost dates, weekly checklist, in-browser assistant |
+| **[indian-taste](https://github.com/zenXD45/indian-taste)** | Marketing site for a family restaurant and homestay in Uttarakhand — Next.js 16, Tailwind v4, Motion |
+| **[scroll-hero-animation](https://github.com/zenXD45/scroll-hero-animation)** | Scroll-driven car hero — GSAP ScrollTrigger and Lenis |
+| **[walker-gif-picker](https://github.com/zenXD45/walker-gif-picker)** | Walky Gifs — a native GIF picker inside the Walker launcher for Hyprland and Sway |
+| **[Ani_backend](https://github.com/zenXD45/Ani_backend)** | Anime scraping API with multiple providers, containerised with Docker |
+| **[chat-app](https://github.com/zenXD45/chat-app)** | Earlier MERN chat build — the seed for Cipher |
+| **[frontend-assessment](https://github.com/zenXD45/frontend-assessment)** | Next.js + MUI + Zustand assessment against DummyJSON, with NextAuth credentials |
+| **[avenly-bakehouse](https://github.com/zenXD45/avenly-bakehouse)** | Bakery brand site built with Vite |
+| **[Zen-Shell](https://github.com/zenXD45/Zen-Shell)** | The earlier glassmorphic Hyprland shell — dynamic island, dock, spotlight, desktop widgets |
+| **[portfolio](https://github.com/zenXD45/portfolio)** | This profile's site · [live](https://parag-portfolio-red.vercel.app) |
 
 </details>
 
----
-
-## 📫 Connect with Me
-
-<div align="center">
-  <a href="https://github.com/zenXD45">
-    <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" />
-  </a>
-  <a href="https://mangaverse-tawny.vercel.app">
-    <img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Mangaverse live" />
-  </a>
-  <a href="https://hfp-ten.vercel.app">
-    <img src="https://skillicons.dev/icons?i=react&theme=dark" alt="HFP live" />
-  </a>
-</div>
-
-<br>
-
 <div align="center">
 
-### Thanks for visiting my profile! ✨
+<br />
 
-<img src="https://komarev.com/ghpvc/?username=zenXD45&label=profile+views&color=58a6ff&style=flat" alt="Profile views" />
+Reach me at [mparag838@gmail.com](mailto:mparag838@gmail.com) — or find me on [LinkedIn](https://www.linkedin.com/in/parag-manwal).
+
+<img src="https://komarev.com/ghpvc/?username=zenXD45&amp;label=views&amp;color=15181c&amp;style=flat-square" alt="Profile views" />
 
 </div>
