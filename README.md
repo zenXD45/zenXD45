@@ -2,10 +2,10 @@
 
 Full-stack developer in Dehradun, India. I build real-time web apps, encryption that happens in the browser, and the Linux desktop I work on. BCA 2026.
 
-<a href="https://portfolio.mparag838.workers.dev"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=cloudflare&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/parag-manwal"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
-<a href="mailto:mparag838@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
-<a href="https://github.com/zenXD45?tab=repositories"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub" /></a>
+<a href="https://portfolio.mparag838.workers.dev"><img src="https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=cloudflare&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/parag-manwal"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mparag838@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/zenXD45?tab=repositories"><img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 
 ## Stack
 
