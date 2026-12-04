@@ -6,13 +6,13 @@ Full-stack developer in Dehradun, India. I build real-time web apps, encryption 
 
 ## Work
 
-**[FlowBoard](https://github.com/zenXD45/flowboard)** — real-time Kanban
+**[FlowBoard](https://github.com/zenXD45/flowboard)** — real-time Kanban  
 HTTP for reads, acknowledged socket commands for writes. Optimistic card moves are checked against server-side versions, so a stale drag gets rejected instead of corrupting the board. `React 19` `Express 5` `MongoDB` `Socket.io` [live](https://flowboard-nine-cyan.vercel.app)
 
-**[Cipher](https://github.com/zenXD45/cipher)** — chat the server can't read
+**[Cipher](https://github.com/zenXD45/cipher)** — chat the server can't read  
 Messages are sealed with AES-256-GCM in the browser, content keys wrapped with RSA-OAEP, private keys kept in IndexedDB. The server only ever holds ciphertext. `React` `Node` `Web Crypto` `Socket.io`
 
-**[ZenShell](https://github.com/zenXD45/zenshell)** — Hyprland desktop written in QML
+**[ZenShell](https://github.com/zenXD45/zenshell)** — Hyprland desktop written in QML  
 Dynamic island, dock, spotlight search, fifteen generated themes. Runs on Quickshell, and it's my daily driver. ★ 8
 
 ## Stack
@@ -21,7 +21,7 @@ Dynamic island, dock, spotlight search, fifteen generated themes. Runs on Quicks
 
 ## Experience
 
-**Web Developer Intern** · Him Village E-Prahari NGO · Oct–Nov 2025
+**Web Developer Intern** · Him Village E-Prahari NGO · Oct–Nov 2025  
 Built and maintained web assets, fixed frontend and backend issues, reworked page layouts for their sustainability and Waste-to-Wonder initiatives.
 
 **BCA, Computer Science** · Swami Rama Himalayan University · 2023–2026
